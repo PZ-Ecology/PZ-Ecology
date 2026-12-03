@@ -7,6 +7,20 @@
     "text": "Dr. Justin Pomeranz\nHere is some information about me:\n\n\nOther Person in Lab\nTesting output"
   },
   {
+    "objectID": "envs318.html",
+    "href": "envs318.html",
+    "title": "ENVS318",
+    "section": "",
+    "text": "All materials for this course can be found here: https://jpomz.github.io/ENVS318-Applied-R-NatSci/"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Publications can be found at:\nGoogle Scholar\nResearch Gate"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -14,10 +28,24 @@
     "text": "Welcome to the PZ Ecology Website! This website is for Dr. Justin Pomeranz and his students at Colorado Mesa University"
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Research information coming soon."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "PZ Ecology",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "envs475.html",
+    "href": "envs475.html",
+    "title": "ENVS318",
+    "section": "",
+    "text": "All materials for this course can be found here: https://jpomz.github.io/ENVS475/"
   }
 ]
