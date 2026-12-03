@@ -1,5 +1,5 @@
 ---
-title: "ENVS318"
+title: "ENVS475"
 ---
 
 All materials for this course can be found here: <https://jpomz.github.io/ENVS475/>
