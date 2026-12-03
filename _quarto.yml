@@ -19,9 +19,9 @@ website:
       - text: Teaching
         menu:
           - text: ENVS318
-          href: envs318.qmd
+            href: envs318.qmd
           - text: ENVS475
-          href: envs475.qmd
+            href: envs475.qmd
         
 
 format:
