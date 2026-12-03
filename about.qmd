@@ -1,5 +1,0 @@
----
-title: "About"
----
-
-Welcome to the PZ Ecology Website! This website is for Dr. Justin Pomeranz and his students at [Colorado Mesa University](https://www.coloradomesa.edu/)
