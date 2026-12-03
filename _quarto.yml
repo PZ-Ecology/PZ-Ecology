@@ -6,12 +6,23 @@ website:
   title: "PZ Ecology"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
-      - people.qmd
-      - research.qmd
-      - publications.qmd
+#      - href: index.qmd
+#        text: Home
+      - text: About
+        href: about.qmd
+      - text: People
+        href: people.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Teaching
+        menu:
+          - text: ENVS318
+          href: envs318.qmd
+          - text: ENVS475
+          href: envs475.qmd
+        
 
 format:
   html:
