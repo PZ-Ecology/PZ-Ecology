@@ -1,17 +1,17 @@
 [
   {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "People",
-    "section": "",
-    "text": "Dr. Justin Pomeranz\nHere is some information about me:\n\n\nOther Person in Lab\nTesting output"
-  },
-  {
     "objectID": "envs318.html",
     "href": "envs318.html",
     "title": "ENVS318",
     "section": "",
     "text": "All materials for this course can be found here: https://jpomz.github.io/ENVS318-Applied-R-NatSci/"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "PZ Ecology",
+    "section": "",
+    "text": "Welcome to the PZ Ecology Website! This website is for Dr. Justin Pomeranz and his students at Colorado Mesa University"
   },
   {
     "objectID": "publications.html",
@@ -28,17 +28,17 @@
     "text": "Research information coming soon."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "PZ Ecology",
-    "section": "",
-    "text": "Welcome to the PZ Ecology Website! This website is for Dr. Justin Pomeranz and his students at Colorado Mesa University"
-  },
-  {
     "objectID": "envs475.html",
     "href": "envs475.html",
     "title": "ENVS475",
     "section": "",
     "text": "All materials for this course can be found here: https://jpomz.github.io/ENVS475/"
+  },
+  {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "Dr. Justin Pomeranz\nHere is some information about me:\n\n\nOther Person in Lab\nTesting output"
   }
 ]
