@@ -2,4 +2,4 @@
 title: "PZ Ecology"
 ---
 
-Welcome to the PZ Ecology Website! This website is for Dr. Justin Pomeranz and his students at Colorado Mesa University
+Welcome to the PZ Ecology Website! This website is for Dr. Justin Pomeranz and his students at [Colorado Mesa University](coloradomesa.edu)
